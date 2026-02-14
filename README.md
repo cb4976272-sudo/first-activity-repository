@@ -1,2 +1,2 @@
 # first-activity-repository
-activit 1
+activity 1
